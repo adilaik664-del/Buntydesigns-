@@ -2,4 +2,4 @@
 
 Premium logo identities for growing brands, at an accessible price.
 
-The live site is configured for `buntydesigns.com` through GitHub Pages.
+Custom-domain configuration is prepared for `buntydesigns.com` through GitHub Pages.
